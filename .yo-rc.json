@@ -1,0 +1,20 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.18.0",
+    "sdksVersions": {},
+    "version": "1.22.2",
+    "libraryName": "field-customizer",
+    "libraryId": "f7276947-8c7d-4e82-8bfe-85a8576ee9a4",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "FieldCustomizer",
+    "solutionShortDescription": "FieldCustomizer description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "extension",
+    "extensionType": "FieldCustomizer"
+  }
+}
